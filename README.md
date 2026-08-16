@@ -1,2 +1,8 @@
-# leetcode-solutions
-Daily LeetCode solutions and problem-solving practice
+# LeetCode Solutions
+
+My daily LeetCode problem-solving journey.
+
+## Progress
+- 2029 — Stone Game IX ✅
+
+More solutions coming...
