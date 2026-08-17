@@ -1,8 +1,29 @@
 # LeetCode Solutions
 
-My daily LeetCode problem-solving journey.
+My daily LeetCode problem-solving journey in **C++**.
 
-## Progress
-- 2029 — Stone Game IX ✅
+I’m using LeetCode to improve my **problem-solving, algorithms, data structures, and coding skills** through consistent practice.
 
-More solutions coming...
+## 🚀 Progress
+
+| Problem             | Topic               | Status   |
+| ------------------- | ------------------- | -------- |
+| 2029. Stone Game IX | Game Theory         | ✅ Solved |
+| 1563. Stone Game V  | Dynamic Programming | ✅ Solved |
+
+## 🎯 Goals
+
+* Solve LeetCode problems consistently
+* Strengthen DSA and problem-solving skills
+* Understand the logic behind every solution
+* Maintain clean and readable C++ solutions
+* Build a strong coding foundation for AI/ML
+
+## 📌 Approach
+
+I don't want to just copy solutions.
+The goal is to **understand the problem → build the logic → implement the solution → analyze the complexity**.
+
+More solutions coming... 🚀
+
+**Language:** C++
