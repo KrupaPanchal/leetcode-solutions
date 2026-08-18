@@ -6,10 +6,13 @@ I’m using LeetCode to improve my **problem-solving, algorithms, data structure
 
 ## 🚀 Progress
 
-| Problem             | Topic               | Status   |
-| ------------------- | ------------------- | -------- |
-| 2029. Stone Game IX | Game Theory         | ✅ Solved |
-| 1563. Stone Game V  | Dynamic Programming | ✅ Solved |
+**3 problems solved** and counting 🚀
+
+| Problem                                       | Topic                  | Status   |
+| --------------------------------------------- | ---------------------- | -------- |
+| 2029. Stone Game IX                           | Game Theory            | ✅ Solved |
+| 1563. Stone Game V                            | Dynamic Programming    | ✅ Solved |
+| 3471. Find the Largest Almost Missing Integer | Array / Sliding Window | ✅ Solved |
 
 ## 🎯 Goals
 
