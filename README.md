@@ -6,7 +6,7 @@ I’m using LeetCode to improve my **problem-solving, algorithms, data structure
 
 ## 🚀 Progress
 
-**4 problems solved** and counting 🚀
+**5 problems solved** and counting 🚀
 
 | Problem                                       | Topic                  | Status   |
 | --------------------------------------------- | ---------------------- | -------- |
@@ -14,6 +14,7 @@ I’m using LeetCode to improve my **problem-solving, algorithms, data structure
 | 1563. Stone Game V                            | Dynamic Programming    | ✅ Solved |
 | 3471. Find the Largest Almost Missing Integer | Array / Sliding Window | ✅ Solved |
 | 1386. Cinema Seat Allocation                  | Greedy / Bitmask       | ✅ Solved |
+| 3069. Distribute Elements Into Two Arrays I   | Array / Simulation     | ✅ Solved |
 
 ## 🎯 Goals
 
