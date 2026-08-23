@@ -1,12 +1,14 @@
 # LeetCode Solutions
 
-My daily LeetCode problem-solving journey in **C++**.
+My daily **LeetCode problem-solving journey** in C++ 🚀
 
-I’m using LeetCode to improve my **problem-solving, algorithms, data structures, and coding skills** through consistent practice.
+This repository contains my solutions to LeetCode problems as I build a stronger foundation in **DSA, algorithms, data structures, and problem-solving** through consistent practice.
+
+The goal is not just to get an accepted solution, but to understand the **logic, approach, and time/space complexity** behind every problem.
 
 ## 🚀 Progress
 
-**6 problems solved** and counting 🚀
+**8 problems solved** and counting 🚀
 
 | Problem                                            | Topic                               | Status   |
 | -------------------------------------------------- | ----------------------------------- | -------- |
@@ -16,6 +18,31 @@ I’m using LeetCode to improve my **problem-solving, algorithms, data structure
 | 1386. Cinema Seat Allocation                       | Greedy / Bitmask                    | ✅ Solved |
 | 3069. Distribute Elements Into Two Arrays I        | Array / Simulation                  | ✅ Solved |
 | 3116. Kth Smallest Amount With Single Denomination | Binary Search / Inclusion-Exclusion | ✅ Solved |
+| 2121. Digit Sum and Product Divisibility           | Math / Digit Manipulation           | ✅ Solved |
+| 1927. Sum Game                                     | Game Theory / Greedy                | ✅ Solved |
+
+## 📚 Topics Practiced
+
+* Binary Search
+* Dynamic Programming
+* Game Theory
+* Greedy Algorithms
+* Arrays & Simulation
+* Bitmasking
+* Math & Digit Manipulation
+* Inclusion-Exclusion
+* Sliding Window
+
+## 🧠 Learning Approach
+
+For every problem, I follow this process:
+
+1. Understand the problem
+2. Identify the pattern or algorithm
+3. Build the solution step by step
+4. Implement it in C++
+5. Analyze time and space complexity
+6. Add the solution to this repository
 
 ## 🎯 Goals
 
@@ -24,11 +51,12 @@ I’m using LeetCode to improve my **problem-solving, algorithms, data structure
 * Understand the logic behind every solution
 * Maintain clean and readable C++ solutions
 * Build a strong coding foundation for AI/ML
+* Stay consistent and improve problem-solving skills
+* Gradually move from easy problems to more challenging problems
 
-## 📌 Approach
+## 📈 Progress Tracker
 
-I don't want to just copy solutions.
-The goal is to **understand the problem → build the logic → implement the solution → analyze the complexity**.
+**8 / 100+ problems completed**
 
 More solutions coming... 🚀
 
